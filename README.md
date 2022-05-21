@@ -4,7 +4,7 @@ Lightweight weather dashboard built with React + Vite and deployed via GitHub Pa
 
 ## Stack
 
-- React 17.0.1 + Vite 2.0.5 (февраль 2021)
+- React 17.0.1 + Vite 2.0.5
 - React Query 3.12 (`react-query`)
 - React Router 5.2
 - Tailwind CSS 2.0.4 + PostCSS 8.2
